@@ -1,0 +1,35 @@
+
+Camera serial number        = 144116
+Camera type                 = RMK TOP 15
+Lens type                   = PLEOGON A3
+Date of Calibration Report  = 29.09.00
+Principal distance          = 152.818 mm
+Number of fiducial marks    = 8
+Shape of fiducial marks     = DOT
+   (dot, cross arms, wedge)
+
+
+Fiducial #         x(mm)          y(mm)
+    1            113.021          0.004
+    2           -112.988          0.005
+    3              0.011        113.015
+    4              0.012       -112.971
+    5            113.008        113.009
+    6           -112.986       -112.992
+    7           -112.990        113.003
+    8            113.018       -112.990
+
+Principal point of autocollimation:  0.004    -0.006 mm
+Point of best symmetry            :  0.001     0.001 mm
+
+Distortion information
+----------------------
+
+Number of semi-diagonals  =  1
+
+Distortion informationb @  =  10 mm
+
+Semi-diagonal   Orientation   Distortion values (1...16) microns                     MEAN
+                               0.0   1.0   1.0   2.0    3.0    3.0    4.0    3.0
+                               2.0   1.0   0.0  -1.0   -2.0   -2.0   -4.0    0.0     0.0
+
